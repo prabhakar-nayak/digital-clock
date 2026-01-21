@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #282c34;
+  font-family: Arial, sans-serif;
+}
+
+.clock-container {
+  text-align: center;
+}
+
+#clock, #date {
+  font-size: 3rem;
+  color: #61dafb;
+  letter-spacing: 2px;
+}
+#clock {
+  transition: all 0.3s ease-in-out;
+}
+#date {
+    font-size: large;
+    color: white;
+}
